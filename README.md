@@ -35,7 +35,7 @@ python3 -m http.server 8000
 | `index.html` | 入口页面 |
 | `index.js` | 引擎 JS 胶水层 |
 | `index.wasm` | 引擎本体（约 39 MB） |
-| `index.pck` | 资源包：56 个关卡、模型、贴图（约 41 MB） |
+| `index.pck` | 资源包：45 个关卡、模型、贴图（约 41 MB） |
 | `index.png` / `index.icon.png` / `index.apple-touch-icon.png` | 图标 |
 
 以上文件缺一不可，不要单独删。
